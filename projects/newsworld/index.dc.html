@@ -34,7 +34,7 @@ a:hover{color:#F59E0B}
 <div style="background:#0B0F1A;color:#fff;overflow-x:hidden">
 
   <header style="position:sticky;top:0;z-index:20;background:rgba(11,15,26,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)">
-    <div style="max-width:1320px;margin:0 auto;padding:16px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+    <div style="max-width:1320px;margin:0 auto;padding:16px clamp(20px,5vw,32px);display:flex;align-items:center;justify-content:space-between;gap:24px">
       <div style="display:flex;align-items:center;gap:12px;font-weight:900;font-size:20px;letter-spacing:-0.02em;white-space:nowrap"><img src="./assets/logo-dark.webp" alt="" style="width:40px;height:40px;object-fit:contain">News World<span style="color:#F59E0B;margin-left:-12px">.</span>AI</div>
       <nav style="display:flex;gap:18px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;flex-wrap:nowrap;justify-content:flex-end;min-width:0;overflow-x:auto;scrollbar-width:none;white-space:nowrap">
         <a href="#sprak" style="color:rgba(255,255,255,.7)" style-hover="color:#fff">Språk</a>
@@ -46,7 +46,7 @@ a:hover{color:#F59E0B}
     </div>
   </header>
 
-  <section data-screen-label="01 Hero" style="position:relative;min-height:calc(100vh - 69px);display:flex;flex-direction:column;justify-content:center;padding:72px 32px 56px;background:#0B0F1A">
+  <section data-screen-label="01 Hero" style="position:relative;min-height:calc(100vh - 69px);display:flex;flex-direction:column;justify-content:center;padding:clamp(48px,10vw,72px) clamp(20px,5vw,32px) 56px;background:#0B0F1A">
     <div style="position:absolute;right:-12vw;top:50%;transform:translateY(-50%);width:62vw;max-width:900px;aspect-ratio:1;background:#fff;opacity:.035;border-radius:50%;pointer-events:none"></div>
     <div style="position:relative;max-width:1320px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:48px">
       <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6)">
@@ -81,7 +81,7 @@ a:hover{color:#F59E0B}
 
   
 
-  <section id="sprak" data-screen-label="02 Morsmål" style="padding: 140px 32px; background-color: #0B0F1A">
+  <section id="sprak" data-screen-label="02 Morsmål" style="padding: clamp(80px,14vw,140px) clamp(20px,5vw,32px); background-color: #0B0F1A">
     <div style="max-width:1320px;margin:0 auto;display:flex;flex-direction:column;gap:64px">
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:40px;align-items:end">
         <div style="display:flex;flex-direction:column;gap:20px">
@@ -112,7 +112,7 @@ a:hover{color:#F59E0B}
     </div>
   </section>
 
-  <section id="referat" data-screen-label="03 AI-referat" style="background:#F59E0B;color:#111827;padding:140px 32px">
+  <section id="referat" data-screen-label="03 AI-referat" style="background:#F59E0B;color:#111827;padding:clamp(80px,14vw,140px) clamp(20px,5vw,32px)">
     <div style="max-width:1320px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:64px;align-items:center">
       <div style="display:flex;flex-direction:column;gap:24px">
         <span style="font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase">02 — AI-referat</span>
@@ -142,7 +142,7 @@ a:hover{color:#F59E0B}
     </div>
   </section>
 
-  <section id="kilder" data-screen-label="04 Alle kilder" style="background:#fff;color:#111827;padding:140px 32px">
+  <section id="kilder" data-screen-label="04 Alle kilder" style="background:#fff;color:#111827;padding:clamp(80px,14vw,140px) clamp(20px,5vw,32px)">
     <div style="max-width:1320px;margin:0 auto;display:flex;flex-direction:column;gap:64px">
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:40px;align-items:end">
         <div style="display:flex;flex-direction:column;gap:20px">
@@ -151,15 +151,15 @@ a:hover{color:#F59E0B}
         </div>
         <p style="margin:0;max-width:520px;font-size:19px;line-height:1.5;color:#4A4A55;text-wrap:pretty">Under referatet ligger lenkene til hver artikkel, fra hvert land. Vil du lese NRK eller Reuters selv, er du ett klikk unna. Reaksjoner fra de som uttaler seg er samlet på samme sted, enten det kommer fra redaksjonelle eller sosiale medier.</p>
       </div>
-      <div style="display:flex;flex-direction:column;gap:18px;padding:36px;background:#111827;color:#fff;box-shadow:16px 16px 0 #E11D48">
+      <div style="display:flex;flex-direction:column;gap:18px;padding:clamp(22px,6vw,36px);background:#111827;color:#fff;box-shadow:clamp(8px,2.5vw,16px) clamp(8px,2.5vw,16px) 0 #E11D48">
         <div style="display:flex;flex-wrap:wrap;gap:12px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.7)"><span style="background:#E11D48;color:#fff;padding:4px 8px">Sakens overskrift</span><span style="color:#F59E0B">Verden</span><span>214 kilder</span><span>38 min siden</span></div>
-        <h3 style="margin:0;font-weight:900;font-size:clamp(30px,3.6vw,56px);line-height:1;letter-spacing:-0.03em;text-wrap:balance">Jordskjelv på 7,4 utenfor Japan: tsunamivarselet er opphevet, ingen meldt omkommet</h3>
+        <h3 lang="nb" style="margin:0;font-weight:900;font-size:clamp(26px,3.6vw,56px);line-height:1.04;letter-spacing:-0.03em;text-wrap:balance;hyphens:auto;overflow-wrap:break-word">Jordskjelv på 7,4 utenfor Japan: tsunamivarselet er opphevet, ingen meldt omkommet</h3>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:48px">
         <div style="display:flex;flex-direction:column;border-top:3px solid #111827">
           <span style="padding:14px 0;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#E11D48;border-bottom:1px solid rgba(17,24,39,.12)">Slik skriver mediene om saken</span>
           <sc-for list="{{ sources }}" as="src" hint-placeholder-count="6">
-            <a href="{{ src.url }}" target="_blank" rel="noopener" style="display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid rgba(17,24,39,.12);color:#111827" style-hover="color:#E11D48">
+            <a href="{{ src.url }}" target="_blank" rel="noopener" style="display:grid;grid-template-columns:clamp(64px,20vw,120px) minmax(0,1fr) auto;gap:clamp(10px,3vw,16px);align-items:center;padding:18px 0;border-bottom:1px solid rgba(17,24,39,.12);color:#111827" style-hover="color:#E11D48">
               <span style="font-size:12px;font-weight:800;letter-spacing:.08em;color:#5A5A66">{{ src.cc }}</span>
               <span style="display:flex;flex-direction:column;gap:3px;min-width:0"><span style="font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#5A5A66">{{ src.name }}</span><span style="font-size:18px;font-weight:700;line-height:1.3">{{ src.title }}</span></span>
               <span style="font-size:20px">↗</span>
@@ -190,7 +190,7 @@ a:hover{color:#F59E0B}
     </div>
   </section>
 
-  <section data-screen-label="05 Megasak" style="background:#111827;border-top:6px solid #E11D48;padding:140px 32px">
+  <section data-screen-label="05 Megasak" style="background:#111827;border-top:6px solid #E11D48;padding:clamp(80px,14vw,140px) clamp(20px,5vw,32px)">
     <div style="max-width:1320px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:64px">
       <div style="display:flex;flex-direction:column;gap:24px">
         <span style="display:flex;align-items:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#E11D48"><span style="width:10px;height:10px;background:#E11D48;animation:nwPulse 1.2s infinite"></span>04 — Megasaker</span>
@@ -212,13 +212,13 @@ a:hover{color:#F59E0B}
     </div>
   </section>
 
-  <section style="background:#E11D48;padding:120px 32px">
+  <section style="background:#E11D48;padding:clamp(72px,12vw,120px) clamp(20px,5vw,32px)">
     <div style="max-width:1320px;margin:0 auto">
       <p style="margin:0;font-weight:900;font-size:clamp(40px,6.4vw,104px);line-height:.95;letter-spacing:-0.04em;text-wrap:balance">Alle kan være sin egen redaktør. <span style="color:#111827">Og nyheter leses best sammen med venner.</span></p>
     </div>
   </section>
 
-  <section id="sosialt" data-screen-label="06 Sosialt" style="background:#0B0F1A;padding:140px 32px">
+  <section id="sosialt" data-screen-label="06 Sosialt" style="background:#0B0F1A;padding:clamp(80px,14vw,140px) clamp(20px,5vw,32px)">
     <div style="max-width:1320px;margin:0 auto;display:flex;flex-direction:column;gap:64px">
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:40px;align-items:end">
         <div style="display:flex;flex-direction:column;gap:20px">
@@ -290,7 +290,7 @@ a:hover{color:#F59E0B}
     </div>
   </section>
 
-  <section id="bidra" data-screen-label="07 Bidra" style="background:#fff;color:#111827;padding:140px 32px">
+  <section id="bidra" data-screen-label="07 Bidra" style="background:#fff;color:#111827;padding:clamp(80px,14vw,140px) clamp(20px,5vw,32px)">
     <div style="max-width:1320px;margin:0 auto;display:flex;flex-direction:column;gap:64px">
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:40px;align-items:end">
         <div style="display:flex;flex-direction:column;gap:20px">
@@ -331,7 +331,7 @@ a:hover{color:#F59E0B}
     </div>
   </section>
 
-  <section data-screen-label="08 Prototypen" style="background:#fff;color:#111827;padding:140px 32px">
+  <section data-screen-label="08 Prototypen" style="background:#fff;color:#111827;padding:clamp(80px,14vw,140px) clamp(20px,5vw,32px)">
     <div style="max-width:1320px;margin:0 auto;display:flex;flex-direction:column;gap:96px">
       <p style="margin:0;font-weight:900;font-size:clamp(56px,9vw,152px);line-height:.88;letter-spacing:-0.045em;text-wrap:balance">It’s your <span style="color:#E11D48">newsworld.</span></p>
       <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;padding-top:20px;border-top:3px solid #111827">

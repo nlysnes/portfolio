@@ -22,16 +22,16 @@
 <div style="min-height: 100vh; background: var(--rr-n-050); color: var(--fg-1); font-family: var(--font-body);">
 
   <header style="position: relative; z-index: 50; background: rgba(21, 22, 26, 0.96); border-bottom: 1px solid rgba(255, 255, 255, 0.08);">
-    <div style="max-width: 1200px; margin: 0 auto; padding: 16px 28px; display: flex; align-items: center; gap: 20px;">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 16px clamp(16px, 4vw, 28px); display: flex; align-items: center; gap: 12px 20px; flex-wrap: wrap;">
       <img src="assets/retail-repair-wordmark-white.png" alt="Retail Repair" style="height: 26px; width: auto; display: block;">
       
-      <nav style="flex: 1; display: flex; justify-content: flex-end; gap: 22px; flex-wrap: wrap;">
+      <nav style="flex: 1 1 auto; min-width: 0; order: 3; width: 100%; display: flex; justify-content: flex-start; gap: 22px; overflow-x: auto; scrollbar-width: none;">
         <a href="#steg-1" style="color: #FFFFFF; font-size: 13px; font-weight: 500; opacity: 0.85;">Søk</a>
         <a href="#steg-2" style="color: #FFFFFF; font-size: 13px; font-weight: 500; opacity: 0.85;">Sprengskisse</a>
         <a href="#steg-3" style="color: #FFFFFF; font-size: 13px; font-weight: 500; opacity: 0.85;">Assistent</a>
         <a href="#merker" style="color: #FFFFFF; font-size: 13px; font-weight: 500; opacity: 0.85;">Merker</a>
       </nav>
-      <a href="Reservedeler.dc.html" style="flex: none;">
+      <a href="Reservedeler.dc.html" style="flex: none; margin-left: auto;">
         <x-import component-from-global-scope="RetailRepairDesignSystem_019e30.Button" variant="primary" size="sm" icon="arrow-up-right" hint-size="150px,36px"><span style="white-space: nowrap;">Åpne prototypen</span></x-import>
       </a>
     </div>
@@ -225,7 +225,7 @@
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px 64px; align-items: end;">
       <div style="display: flex; flex-direction: column; gap: 16px;">
         <x-import component-from-global-scope="RetailRepairDesignSystem_019e30.Eyebrow" color="var(--pv, #EB6703)" hint-size="160px,24px">Ulike farger per merke</x-import>
-        <h2 style="margin: 0; font-family: var(--font-display); font-weight: 800; font-size: clamp(36px, 4.4vw, 52px); line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance; color: #FFFFFF; width: 412px; height: 125px">Ett delelager. <br>unik side for hvert merke</h2>
+        <h2 style="margin: 0; font-family: var(--font-display); font-weight: 800; font-size: clamp(36px, 4.4vw, 52px); line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance; color: #FFFFFF; max-width: 412px">Ett delelager. <br>unik side for hvert merke</h2>
       </div>
       <p style="margin: 0; font-size: 17px; line-height: 1.6; color: rgba(255, 255, 255, 0.8); max-width: 52ch; text-wrap: pretty;">Når kunden velger merke, følger knapper, markører, glød og logo merkets farge.&nbsp;</p>
     </div>
